@@ -4,7 +4,7 @@
     "strategy": "top10",
     "account_id": "1",
     "account_label": "test",
-    "generated_at": "2027-01-01T01:54:24Z",
+    "generated_at": "2027-01-02T01:58:37Z",
     "trading_date": "2026-12-31",
     "dry_run": false,
     "strategy_status": "active",
@@ -3749,7 +3749,7 @@
       97278.17,
       96309.45,
       95511.86,
-      94597.86
+      94597.87
     ]
   }
 }
